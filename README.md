@@ -7,11 +7,20 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/gowthamk10895)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gowthamkofficial2007@gmail.com)
  
+![Views](https://komarev.com/ghpvc/?username=Gowtham-26K&style=for-the-badge&label=PROFILE+VIEWS)
+ 
 </div>
  
 ## 👨‍💻 About Me
  
-I build database-driven web applications and have led small project teams. Based in Chennai.
+```python
+class GowthamK:
+    education = "B.Sc. Computer Science, Guru Nanak College, Chennai"
+    builds    = "Database-driven web applications"
+    stack     = ["PHP", "MySQL", "JavaScript", "Python", "Java"]
+    strengths = ["Team Coordination", "Communication", "Workflow Management"]
+    open_to   = "Technical and non-technical roles"
+```
  
 ## 🛠️ Tech Stack
  
@@ -29,9 +38,14 @@ I build database-driven web applications and have led small project teams. Based
  
 ## 💼 Experience
  
+<details>
+<summary><b>Click to view my journey at Pentagon Innovations</b></summary>
+ 
 - **Team Lead, HRMS project**, Pentagon Innovations (Dec 2025 – Jun 2026)
 - **HR Executive Intern**, Pentagon Innovations (Jul 2025 – Jun 2026)
 - **Developer Intern**, Pentagon Innovations (Apr 2025 – May 2025)
+ 
+</details>
  
 ## 🏆 Achievement
  
