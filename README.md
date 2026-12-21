@@ -1,13 +1,9 @@
 <div align="center">
  
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gowtham%20K&fontSize=60&animation=fadeIn)
- 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=B.Sc.+Computer+Science+Student;PHP+%7C+MySQL+%7C+JavaScript+Developer;3rd+Prize+%40+Nexora+2026+Hackathon;Open+to+Technical+and+Non-Technical+Roles)
+![Banner](./banner.svg)
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/gowthamk10895)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gowthamkofficial2007@gmail.com)
- 
-![Views](https://komarev.com/ghpvc/?username=Gowtham-26K&style=for-the-badge&label=PROFILE+VIEWS)
  
 </div>
  
@@ -51,13 +47,9 @@ class GowthamK:
  
 **3rd Prize, Nexora 2026 Hackathon** (Loyola College) for ClaimReady
  
-## 📊 GitHub Activity
+## 🐍 Contribution Snake
  
 <div align="center">
- 
-![Streak](https://streak-stats.demolab.com?user=Gowtham-26K&theme=tokyonight)
- 
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gowtham-26K&theme=tokyo-night)
  
 ![Snake](https://raw.githubusercontent.com/Gowtham-26K/Gowtham-26K/output/snake.svg)
  
